@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For</title>
+</head>
+<link rel="stylesheet" href="or.css">
+<body>
+    <div id="explicacao">
+        <h1>For</h1>
+        <div id="explicacaoJS">
+        <p>
+            Em JavaScript, for é uma estrutura de controle de loop 
+            que repete um bloco de código um número de vezes especificado,
+            com base em uma condição. É usado para iterar sobre arrays 
+            ou executar tarefas repetitivas, e geralmente inclui três partes
+            principais: inicialização, condição de execução e incremento/decremento 
+            da variável de controle. 
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="exemploFor.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+
+            <p>Digite um número para ver sua tabuada:</p>
+
+            <input type="number" id="numero" placeholder="Ex: 7">
+            <br>
+            <button onclick="mostrarTabuada()">Gerar Tabuada</button>
+          
+            <div id="resultado"></div>
+          
+            <script>
+              function mostrarTabuada() {
+                let numero = Number(document.getElementById("numero").value);
+                let texto = `<h3>Tabuada do ${numero}</h3>`;
+          
+                // 🔹 Laço for para gerar os resultados
+                for (let i = 1; i <= 10; i++) {
+                  texto += `${numero} × ${i} = ${numero * i} <br>`;
+                }
+          
+                document.getElementById("resultado").innerHTML = texto;
+              }
+            </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do While</title>
+    <link rel="stylesheet" href="or.css">
+</head>
+<body>
+    <div id="explicacao">
+        <h1>Do While</h1>
+        <div id="explicacaoDoWhile">
+        <p>
+            É uma estrutura de repetição em programação que garante a execução de um bloco de <br>
+            código pelo menos uma vez, antes de verificar uma condição. 
+            Após a primeira execução,<br> o bloco de código é repetido enquanto a condição 
+            especificada for verdadeira <br> de forma mais eficiente do que criar uma variável 
+            separada para cada item. <br>
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="exemploV.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+            <ul id="listaDeFrutas">
+            </ul>
+            
+  <p id="resultado"></p>
+  <input type="number" id="numeroFinal" placeholder="Digite um número" />
+  <button id="button" onclick="mostrarNumeros()">Executar Exemplo</button>
+
+  <div id="resultado"></div>
+
+  <script>
+    function mostrarNumeros() {
+      const input = document.getElementById("numeroFinal");
+      const resultado = document.getElementById("resultado");
+      const numeroFinal = parseInt(input.value);
+
+      
+      if (isNaN(numeroFinal) || numeroFinal <= 0) {
+        resultado.innerHTML =  "Por favor, digite um número maior que zero.";
+        return;
+      }
+
+      let contador = 1;
+      let texto = "";
+
+    
+      do {
+        texto += "Número: " + contador + "<br>";
+        contador++;
+      } while (contador <= numeroFinal);
+
+    
+      resultado.innerHTML = texto;
+    }
+  </script>
+    </div>
+    </div>
+</body>
+</html>

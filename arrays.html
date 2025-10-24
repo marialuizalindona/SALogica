@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+    <link rel="stylesheet" href="arrays.css">
+</head>
+<body>
+    <div id="conteudoAr">
+        <h1>Arrays</h1>
+        <div id="explicacaoAr">
+        <p>
+            Arrays, ou arranjos, são estruturas de dados em programação que armazenam uma coleção de <br>
+            múltiplos valores (geralmente do mesmo tipo) sob um único nome de variável. <br>
+            Eles são organizados de forma sequencial e cada elemento é acessado por um índice numérico, <br>
+            começando geralmente em 0. A principal vantagem é a capacidade de organizar e manipular <br>
+            um conjunto de dados de forma mais eficiente do que criar uma variável separada para cada item. <br>
+        </p>
+        </div>
+        <div id="codigoAr">
+            <h2>Exemplo de Código</h2>
+            <p>  
+            <img src="exemploarrays.png" >
+            </p>  
+        </div>
+        
+        <div id="praticoAr">
+            <h3>Exemplo Prático</h3>
+
+    <p>Adicione frutas à lista e veja o array atualizado:</p>
+
+  <input type="text" id="fruta" placeholder="Digite o nome da fruta">
+  <button onclick="adicionarFruta()">Adicionar</button>
+  <button onclick="mostrarFrutas()">Mostrar Todas</button>
+
+  <h3>Resultado:</h3>
+  <div id="resultado"></div>
+
+  <script>
+
+    let frutas = [];
+
+    function adicionarFruta() {
+      let novaFruta = document.getElementById("fruta").value;
+      let resultado = document.getElementById("resultado");
+
+      if (novaFruta !== "") {
+        frutas.push(novaFruta);
+        resultado.innerHTML = `Fruta "${novaFruta}" adicionada com sucesso!`;
+        document.getElementById("fruta").value = "";
+      } else {
+        resultado.innerHTML = "Digite o nome de uma fruta antes de adicionar.";
+      }
+    }
+
+    function mostrarFrutas() {
+      let resultado = document.getElementById("resultado");
+
+      if (frutas.length > 0) {
+        resultado.innerHTML = `
+          🧺 Frutas na lista: <strong>${frutas.join(", ")}</strong>
+          <br><br>Total de frutas: ${frutas.length}
+        `;
+      } else {
+        resultado.innerHTML = "Nenhuma fruta adicionada ainda.";
+      }
+    }
+  </script>
+        </div>
+    </div>
+</body>
+</html>

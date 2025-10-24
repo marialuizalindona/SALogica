@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Each</title>
+    <link rel="stylesheet" href="or.css">
+</head>
+<body>
+    <div id="explicacao">
+        <h1>Estrutura de Repetição ForEach</h1>
+        <div id="explicacaoEach">
+        <p>
+             A estrutura foreach é uma ferramenta de repetição usada para percorrer coleções de dados, <br>
+             como arrays ou objetos, executando um bloco de código para cada item. <br>
+             Ela simplifica o processo ao não exigir que o programador gerencie manualmente <br>
+             um contador de índice, tornando o código mais legível e organizado. <br>
+             Em JavaScript, forEach é um método para executar uma 
+             função em cada elemento de um array. 
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="exemploForEach.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+
+            <div id="resultado"></div>
+            <input type="text" id="entradaFrutas" placeholder="Ex: Maçã, Banana, Uva">
+            <button onclick="mostrarFrutas()">Mostrar Frutas</button>
+          
+            <div id="resultado"></div>
+          
+            <script>
+              function mostrarFrutas() {
+                const entrada = document.getElementById("entradaFrutas").value;
+                const resultado = document.getElementById("resultado");
+          
+                // Divide o texto em um array, removendo espaços extras
+                const frutas = entrada.split(",").map(fruta => fruta.trim()).filter(f => f !== "");
+          
+                // Verifica se há frutas digitadas
+                if (frutas.length === 0) {
+                  resultado.innerHTML = "⚠️ Digite pelo menos uma fruta!";
+                  return;
+                }
+          
+                let texto = "<h3> Lista de Frutas:</h3>";
+          
+                // Percorre o array usando forEach
+                frutas.forEach((fruta, indice) => {
+                  texto += `${indice + 1} - ${fruta}<br>`;
+                });
+          
+                resultado.innerHTML = texto;
+              }
+            </script>
+</body>
+</html>

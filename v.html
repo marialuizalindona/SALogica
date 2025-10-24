@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variáveis e Tipos de Dados</title>
+</head>
+    <link rel="stylesheet" href="variaveis.css">
+    <script src=”variaveis.js”></script>
+<body>
+    <div id="explicacao">
+    <h1>Variáveis e Tipos de Dados</h1>
+    <p>Variáveis em JavaScript são nomes simbólicos para armazenar dados, <br>
+    como números, textos (strings) e valores booleanos, que podem ser <br>
+    usados ou modificados no código. Tipos de dados são as diferentes <br>
+    categorias de informação que uma variável pode conter, como number <br>
+    (números), string (texto), boolean (verdadeiro/falso) e outros. </p>
+    </div>
+
+    <div id="exemplocodigo">
+    <h3>Exemplo de Código</h3>
+    <div id="imgvariaveis">
+    <img src="exemplovariaveis.png">
+    </div>
+    </div>
+
+    <div id="exemplopratico">
+    <h3>Exemplo Prático</h3>
+
+    <p>Digite suas informações abaixo:</p>
+
+    <label>Nome (texto):</label><br>
+    <input type="text" id="nome" placeholder="Ex: Maria"><br>
+  
+    <label>Idade (número):</label><br>
+    <input type="number" id="idade" placeholder="Ex: 18"><br>
+  
+    <label>Altura (em metros):</label><br>
+    <input type="number" id="altura" step="0.01" placeholder="Ex: 1.65"><br>
+  
+    <label>É estudante?</label>
+    <select id="estudante">
+      <option value="true">Sim</option>
+      <option value="false">Não</option>
+    </select><br>
+  
+    <button onclick="mostrarDados()">Mostrar Dados e Tipos</button>
+  
+    <div id="resultado"></div>
+  
+    <script>
+      function mostrarDados() {
+        let nome = document.getElementById("nome").value;     
+        let idade = Number(document.getElementById("idade").value); 
+        let altura = Number(document.getElementById("altura").value); 
+        let estudante = document.getElementById("estudante").value === "true";
+  
+
+        let hobbies = ["ler", "estudar", "viajar"];
+        let pessoa = { nome: nome, idade: idade, altura: altura, estudante: estudante };
+  
+        let texto = `
+          <strong>Nome:</strong> ${nome} <br>
+          Tipo: ${typeof nome} <br><br>
+  
+          <strong>Idade:</strong> ${idade} <br>
+          Tipo: ${typeof idade} <br><br>
+  
+          <strong>Altura:</strong> ${altura} <br>
+          Tipo: ${typeof altura} <br><br>
+  
+          <strong>É estudante?</strong> ${estudante} <br>
+          Tipo: ${typeof estudante} <br><br>
+  
+          <strong>Array hobbies:</strong> ${hobbies.join(", ")} <br>
+          Tipo: ${typeof hobbies} (é um array) <br><br>
+  
+          <strong>Objeto pessoa:</strong> ${JSON.stringify(pessoa)} <br>
+          Tipo: ${typeof pessoa}
+        `;
+  
+        document.getElementById("resultado").innerHTML = texto;
+      }
+    </script>
+</body>
+</html>

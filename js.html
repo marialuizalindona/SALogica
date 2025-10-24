@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções em JavaScript</title>
+</head>
+<link rel="stylesheet" href="or.css">
+<body>
+    <div id="explicacao">
+        <h1>Funções em JavaScript</h1>
+        <div id="explicacaoJS">
+        <p>
+            Funções em JavaScript são blocos de código reutilizáveis que executam uma <br>
+            tarefa específica quando são chamadas. Para criar uma, usa-se a palavra-chave function, <br>
+            seguida pelo nome da função, parênteses para parâmetros opcionais e chaves {} para o corpo <br>
+            do código. Para que a função retorne um valor, usa-se a palavra-chave return <br>
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="variaveisjs.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+            <p>Digite seu nome e idade para saber sua categoria:</p>
+
+            <label>Nome:</label><br>
+            <input type="text" id="nome" placeholder="Ex: Maria"><br>
+          
+            <label>Idade:</label><br>
+            <input type="number" id="idade" placeholder="Ex: 17"><br><br>
+          
+            <button onclick="verificarCategoria()">Ver Categoria</button><br><br>
+          
+            <div id="resultado"></div>
+          
+            <script>
+              // 🔹 Função principal chamada ao clicar no botão
+              function verificarCategoria() {
+                let nome = document.getElementById("nome").value;
+                let idade = Number(document.getElementById("idade").value);
+          
+                // Chama uma função que determina a categoria da pessoa
+                let categoria = classificarIdade(idade);
+          
+                // Chama outra função para montar a mensagem final
+                let mensagem = gerarMensagem(nome, categoria);
+          
+                // Exibe o resultado na tela
+                document.getElementById("resultado").innerHTML = mensagem;
+              }
+          
+              // 🔹 Função para classificar a idade em categorias
+              function classificarIdade(idade) {
+                if (idade < 12) {
+                  return "criança";
+                } else if (idade < 18) {
+                  return "adolescente";
+                } else if (idade < 60) {
+                  return "adulto";
+                } else {
+                  return "idoso";
+                }
+              }
+          
+              // 🔹 Função para gerar uma mensagem personalizada
+              function gerarMensagem(nome, categoria) {
+                return `Olá, <strong>${nome}</strong>! Você é classificado como <strong>${categoria}</strong>.`;
+              }
+            </script>
+        </div>
+    </div>
+</body>
+</html>

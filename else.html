@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruturas Condicional IF/Else</title>
+</head>
+<link rel="stylesheet" href="or.css">
+<body>
+    <div id="explicacao">
+        <h1>Estruturas Condicional IF/Else</h1>
+        <div id="explicacaoDoWhile">
+        <p>
+            As estruturas condicionais if/else em JavaScript 
+            permitem que seu código tome decisões, executando 
+            blocos de código diferentes dependendo se uma condição 
+            é verdadeira ou falsa. A sintaxe básica é
+            if (condição) { // código se verdadeiro } 
+            else { // código se falso }, onde a condição 
+            é uma expressão booleana que é avaliada como true 
+            ou false. Você pode encadear várias condições com else
+            if para lidar com mais de duas possibilidades. 
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="exemploiF.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+
+            <p>Digite sua nota (0 a 10):</p>
+
+            <input type="number" id="nota" placeholder="Ex: 7" min="0" max="10">
+            <br>
+            <button onclick="verificarNota()">Ver Resultado</button>
+          
+            <div id="resultado"></div>
+          
+            <script>
+              function verificarNota() {
+                let nota = Number(document.getElementById("nota").value);
+                let mensagem = "";
+          
+                // 🔹 Estrutura condicional if / else
+                if (nota >= 7) {
+                  mensagem = "🎉 Parabéns! Você foi <strong>aprovado(a)</strong>!";
+                } else if (nota >= 5) {
+                  mensagem = "⚠️ Você está de <strong>recuperação</strong>.";
+                } else {
+                  mensagem = "❌ Você foi <strong>reprovado(a)</strong>. Estude mais e tente novamente!";
+                }
+          
+                // Exibe o resultado
+                document.getElementById("resultado").innerHTML = mensagem;
+              }
+            </script>
+
+</body>
+</html>

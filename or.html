@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Relacionais</title>
+</head>
+<link rel="stylesheet" href="or.css">
+<script src="om.js"></script>
+
+<body>
+    <div id="explicacao">
+        <h1>Operadores Relacionais</h1>
+        <p>Os operadores relacionais em JavaScript 
+        são usados para comparar valores e retornar
+        um resultado booleano (true ou false). Os 
+        principais operadores são: > (maior que), 
+        < (menor que), >= (maior ou igual a), <= 
+        (menor ou igual a), == (igual), != (diferente),
+        === (igualdade restrita) e !== (diferença restrita). 
+        Eles são frequentemente usados em estruturas de controle, 
+        como condicionais, para tomar decisões no código. </p>
+    </div>
+
+    <div id="exemplocodigo">
+        <h3>Exemplo de Código</h3>
+    <div id="imgOr">
+        <img src="exemploOr.png">
+    </div>
+    </div>
+
+    <div id="exemplopratico">
+        <h3>Exemplo Prático</h3>
+
+        <p>Digite dois números:</p>
+    <input type="number" id="num1" value="10">
+    <input type="number" id="num2" value="5"> 
+    <br>
+    <button onclick="comparar()" id="comparacaool">Comparar</button>
+
+        <h3>Resultado:</h3>
+     <div id="resultado">Aguardando comparação...</div>
+
+  <script>
+    function comparar() {
+      let a = Number(document.getElementById("num1").value);
+      let b = Number(document.getElementById("num2").value);
+
+      let saida = `
+        <p>${a} > ${b} ➜ ${a > b}</p>
+        <p>${a} < ${b} ➜ ${a < b}</p>
+        <p>${a} == ${b} ➜ ${a == b}</p>
+        <p>${a} != ${b} ➜ ${a != b}</p>
+        <p>${a} >= ${b} ➜ ${a >= b}</p>
+        <p>${a} <= ${b} ➜ ${a <= b}</p>
+      `;
+
+      document.getElementById("resultado").innerHTML = saida;
+    }
+  </script>
+
+</body>
+</html>

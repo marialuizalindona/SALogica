@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Lógicos</title>
+</head>
+    <link rel="stylesheet" href="or.css">
+    <script src="om.js"></script>
+<body>
+    <div id="explicacao">
+        <h1>Operadores lógicos</h1>
+        <p>Operadores lógicos em JavaScript são símbolos 
+        que combinam ou invertem valores booleanos 
+        (true ou false) para criar condições mais complexas. 
+        Os três operadores principais são o AND (&&), o OR (||) 
+        e o NOT (!). Eles são usados para tomar decisões em código,
+        como em estruturas condicionais e loops.   </p>
+        </div>
+    
+        <div id="exemplocodigo">
+        <h3>Exemplo de Código</h3>
+        <div id="imgOl">
+        <img src="exemploOl (2).png">
+        </div>
+        </div>
+
+        <div id="exemplopratico">
+        <h3>Exemplo Prático</h3>
+
+        <p>Digite seu nome e idade para testar as condições de maioridade:</p>
+
+        <label>Nome:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome"><br><br>
+      
+        <label>Idade:</label>
+        <input type="number" id="idade" placeholder="Digite sua idade"><br><br>
+      
+        <button onclick="verificar()">Verificar</button>
+      
+        <h3>Resultado:</h3>
+        <div id="resultado"></div>
+      
+        <script>
+          function verificar() {
+            let nome = document.getElementById("nome").value;
+            let idade = Number(document.getElementById("idade").value);
+            let resultado = document.getElementById("resultado");
+
+      
+            if (nome !== "" && idade >= 18) {
+              resultado.innerHTML = `Olá, ${nome}! Você é maior de idade e informou um nome válido.`;
+            } else if (nome === "" || idade < 18) {
+              resultado.innerHTML = `Dados incompletos ou restritos. 
+              <br>Verifique se digitou o nome e se tem mais de 18 anos.`;
+            }
+      
+            if (!(idade >= 18)) {
+              resultado.innerHTML += `<br><br> O operador "!" mostra que você NÃO é maior de idade.`;
+            }
+          }
+        </script>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrutura de seleção Switch/Case</title>
+</head>
+<body>
+    <link rel="stylesheet" href="or.css">
+</head>
+<body>
+    <div id="explicacao">
+        <h1>Estrutura de seleção Switch/Case</h1>
+        <div id="explicacaoSwitch">
+        <p>
+            A estrutura switch/case é uma estrutura de seleção de múltipla escolha usada para executar <br>
+            diferentes blocos de código com base no valor de uma expressão. <br>
+            É uma alternativa mais limpa e fácil de ler do que múltiplos if-else if aninhados quando se <br>
+            verifica uma única variável contra vários valores possíveis. <br>
+        </p>
+        </div>
+        <div id="exemplocodigo">
+            <h3>Exemplo de Código</h3>
+            <p>  
+            <img src="exemploSwitch.png" >
+            </p>  
+        </div>
+        
+        <div id="exemplopratico">
+            <h3>Exemplo Prático</h3>
+
+            <p>Digite algum número para ver o seu dia da semana:</p>
+            <input type="number" id="numeroDia" placeholder="1 a 7">
+            <button onclick="verDia()">Ver Dia</button>
+          
+            <div id="resultado"></div>
+          
+            <script>
+            function verDia() {
+            const numero = parseInt(document.getElementById("numeroDia").value);
+            const resultado = document.getElementById("resultado");
+            let dia;
+          
+        switch (numero) {
+                  case 1:
+                    dia = "Domingo";
+                    break;
+                  case 2:
+                    dia = "Segunda-feira";
+                    break;
+                  case 3:
+                    dia = "Terça-feira";
+                    break;
+                  case 4:
+                    dia = "Quarta-feira";
+                    break;
+                  case 5:
+                    dia = "Quinta-feira";
+                    break;
+                  case 6:
+                    dia = "Sexta-feira";
+                    break;
+                  case 7:
+                    dia = "Sábado";
+                    break;
+                  default:
+                    dia = "Número inválido! Digite de 1 a 7.";
+                }
+          
+                resultado.innerHTML = dia;
+              }
+            </script>
+</body>
+</html>

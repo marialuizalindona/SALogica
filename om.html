@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Matemáticos</title>
+</head>
+<link rel="stylesheet" href="om.css">
+<body>
+    <div id="explicacao">
+        <h1>Operadores matemáticos</h1>
+        <p>Operadores matemáticos em JavaScript são símbolos 
+        que realizam operações aritméticas em valores numéricos, 
+        como soma (\(+\)), subtração (\(-\)), multiplicação (\(*\)), 
+        divisão (\(/\)), módulo (\(\)) e exponenciação (\(**\)). 
+        Eles também incluem operadores de incremento (\(++\)) e 
+        decremento (\(--\)) para adicionar ou remover 1 a uma variável, 
+        respectivamente.  </p>
+        </div>
+    
+        <div id="exemplocodigo">
+        <h3>Exemplo de Código</h3>
+        <div id="imgOm">
+        <img src="exemploOm.png">
+        </div>
+        </div>
+    
+        <div id="exemplopratico">
+        <h3>Exemplo Prático</h3>
+
+        <p>Digite dois números e escolha a operação:</p>
+
+        <input type="number" id="num1" value="10">
+        <input type="number" id="num2" value="5">
+    
+        <br>
+    
+        <button onclick="calcular('+')">Adição (+)</button>
+        <button onclick="calcular('-')">Subtração (-)</button>
+        <button onclick="calcular('*')">Multiplicação (*)</button>
+        <button onclick="calcular('/')">Divisão (/)</button>
+        <button onclick="calcular('%')">Módulo (%)</button>
+    
+        <hr>
+    
+        <h3>Resultado:</h3>
+        <p id="resultado">Aguardando operação...</p>
+
+        <script src="om.js"></script>
+    
+</body>
+</html>

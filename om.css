@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap');
+
+body{
+    font-family: Inter;
+    background-color: rgb(0, 3, 26);
+    color: white;
+    text-align: center;
+}
+
+#exemplopratico button{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(100, 0, 131);
+    color: white;
+    border: none;
+    border-radius: 100px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#explicacao h1{
+    color: rgb(180, 115, 241);
+}
+
+#exemplocodigo h3{
+    color: rgb(180, 115, 241);
+}
+
+#exemplopratico h3{
+    color: rgb(180, 115, 241);
+}

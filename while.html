@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repetição While</title>
+</head>
+<link rel="stylesheet" href="or.css">
+<body>
+    <div id="explicacao">
+        <h1>Repetição While</h1>
+        A repetição while em JavaScript é uma estrutura 
+        de controle de fluxo que executa um bloco de 
+        código enquanto uma condição especificada for 
+        verdadeira. A condição é verificada antes de cada 
+        execução do bloco; se a condição for falsa, o loop 
+        é interrompido. Essa estrutura é útil quando o número
+        de repetições é desconhecido antecipadamente. 
+        </div>
+    
+        <div id="exemplocodigo">
+        <h3>Exemplo de Código</h3>
+        <div id="imgvariaveis">
+        <img src="exemploRF.png">
+        </div>
+        </div>
+    
+        <div id="exemplopratico">
+        <h3>Exemplo Prático</h3>
+
+        <p>Digite um número para contar de 1 até ele:</p>
+
+        <input type="number" id="limite" placeholder="Ex: 5">
+        <br>
+        <button onclick="contar()">Contar</button>
+      
+        <div id="resultado"></div>
+      
+        <script>
+          function contar() {
+            let limite = Number(document.getElementById("limite").value);
+            let contador = 1;
+            let texto = `<h3>Contando de 1 até ${limite}:</h3>`;
+      
+            // 🔹 Estrutura de repetição while
+            while (contador <= limite) {
+              texto += contador + "<br>";
+              contador++; // incrementa o contador
+            }
+      
+            document.getElementById("resultado").innerHTML = texto;
+          }
+        </script>
+
+</body>
+</html>

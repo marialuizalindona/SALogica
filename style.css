@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap');
+
+body{
+    font-family: 'Inter';
+    background-color: rgb(0, 3, 26);
+    color: white;
+}
+
+#explicacaojs{
+    text-align: left;
+    padding-left: 50px;
+    display: flex;
+    gap: 40px;
+    font-size: larger;
+}
+#explicacaojs img{
+    width: 500px;
+    height: 300px;
+    padding-right: 50px;
+    margin-bottom: 40px;
+}
+
+#js{
+    width: 25px;
+    height: 25px;
+}
+
+h1{
+    text-align: left;
+}
+
+#conteudoJS{
+    text-align: left;
+    padding-bottom: 30px;
+}
+
+#conteudoJS h1{
+    padding-left: 90px;
+}
+
+#menuTopo{
+    display: flex;
+    justify-content: space-between;
+}
+
+#cxMenus{
+   display: flex;
+   align-items: center;
+   gap: 30px;
+}
+
+.menus{
+    color: white;
+    text-decoration: none;
+}
+
+#logo{
+    width: 80px;
+    height: 80px;
+}
+
+#botoes{
+    padding-left: 90px;
+}
+
+#funcoes h1{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btnFuncoes{
+   color: rgb(255, 255, 255); 
+   background-color: rgb(100, 0, 131);
+   border-radius: 100px;
+   border: none;
+   width: 400px;
+   height: 50px;
+   text-align: center;  
+   font-size: large;
+}
+
+#botoes{
+    text-align: center;
+}
+
+.btnContato{
+    background-color: rgb(1, 1, 175);
+    border-radius: 50px;
+    border: none;
+    height: 30px;
+    width: 70px;
+    color: white;
+}
